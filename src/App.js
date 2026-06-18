@@ -1,25 +1,21 @@
 import logo from './logo.svg';
 import './App.css';
-
-function App() {
+import Compute from './compute.js';
+import Effecthook from './effect.js';
+import App1 from './App1';
+import naure from './images/naure.jpg';
+import { Dependencyarray } from './dependency.js';
+export const App=()=> {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <div>
+  {/* <center><h1>Beautiful Nature</h1></center> */}
+  {/* <center><img src={naure} width={300}></img></center> */}
+  {/* <Compute /> */}
+  {/* <Effecthook /> */}
+  <Dependencyarray />
+  {/* <App1 /> */}
+  </div>
   );
 }
 
-export default App;
+//export default App;
